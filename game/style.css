@@ -1,0 +1,17 @@
+/* Reef of Two Tides — page shell: deep water backdrop, centred 16:9 stage */
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; min-height: 100%; }
+body {
+  background: radial-gradient(1200px 700px at 50% 0%, #0b3b5e 0%, #062238 55%, #03131f 100%);
+  font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+  display: flex; align-items: center; justify-content: center;
+  min-height: 100vh; overflow: hidden;
+}
+#stage { position: relative; width: min(100vw, calc(100vh * 16 / 9)); }
+#game-canvas {
+  display: block; width: 100%; height: auto; aspect-ratio: 16 / 9;
+  border-radius: 10px; box-shadow: 0 24px 80px rgba(0, 0, 0, 0.65), 0 0 0 2px rgba(94, 234, 212, 0.25);
+  cursor: crosshair; touch-action: manipulation; user-select: none;
+}
+#fallback { display: none; color: #cffafe; text-align: center; }
+</style>
